@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "manifest_version": 1,
   "description": "Индивидуальная видимость токенов для игроков.",
-  "icon": https://lopatin1.github.io/selective-visibility/icon.svg",
+  "icon": "https://lopatin1.github.io/selective-visibility/icon.svg",
   "background_url": "http://localhost:5173/background.html",
   "action": {
     "title": "Видимость токенов",
