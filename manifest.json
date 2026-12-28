@@ -2,9 +2,9 @@
   "name": "Selective Visibility",
   "version": "1.0.0",
   "manifest_version": 1,
-  "description": "Индивидуальная видимость токенов для игроков.",
+  "description": "Индивидуальная видимость токенов",
   "icon": "https://lopatin1.github.io/selective-visibility/icon.svg",
-  "background_url": "http://localhost:5173/background.html",
+  "background_url": "https://lopatin1.github.io/selective-visibility/background.html",
   "action": {
     "title": "Видимость токенов",
     "icon": "https://lopatin1.github.io/selective-visibility/icon.svg",
